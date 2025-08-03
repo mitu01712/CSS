@@ -1,0 +1,23 @@
+#second-para {
+    /*
+    border-top-style: solid;
+    border-right-style: dashed;
+    border-bottom-style: dotted;
+    border-left-style: double;
+    border-width: 6px;
+    border-color: red;*/
+
+    border: 4px solid rgb(0, 0, 244);
+
+    border-radius: 8px;
+    border-top: 4px solid blue;
+    border-right: 4px dashed blue;
+    border-bottom: 4px dotted blue;
+    border-left: 4px double red;
+
+}
+
+
+
+
+ 

@@ -1,0 +1,22 @@
+#second-para {
+    border: solid blue;
+    /* padding: 100px;
+    padding-top: 16px;
+    padding-right: 20px;
+    padding-left: 24px;
+    padding-bottom: 28px;  */
+    padding: 16px 20px 24px 28px;
+    padding: 24px 48px;/* first value top and bottom and 2nd value left and right*/
+     
+    margin: 48px;
+    margin-top: 48px;
+    margin-right: 24px;
+    margin-bottom: 32px;
+    margin-left: 60px;
+
+    margin: 48px 24px 32px 60px;
+
+    margin: 48px 60px;
+
+
+}

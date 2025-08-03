@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotating -Box usind transform and transition</title>
+</head>
+<style>
+    .box{
+        width:100px;
+        height: 100px;
+        border: 10px solid black;
+        transform: rotate(45deg);
+        transition: 1.5s;
+        margin: 100px;
+    }
+    .box:hover{
+        background-color: red;
+        transform: rotate(360deg);
+    }
+
+    .box-1-red {
+        width:100px;
+        height: 100px;
+        background-color: red;
+        color: white;
+        position: absolute;
+        left: 0px;
+        top:0;
+        
+    }
+
+    .box-2-blue{
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        color: white;
+        right: 0px;
+        bottom: 0;
+        position: relative;
+    }
+</style>
+<body>
+    <div class="box"></div>
+
+    <div class="box-1-red">
+      
+    </div>
+
+    <div class="box-2-blue">
+
+    </div>
+    
+</body>
+</html>
+

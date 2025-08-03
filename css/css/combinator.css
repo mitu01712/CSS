@@ -1,0 +1,77 @@
+#topbar {
+    width:100%;
+    height: 62px;
+    padding: 12px 80px;
+    border-bottom: 1px solid #ccc;
+    background-color: white;
+    box-sizing: border-box;
+    position: fixed;
+    top:0;
+    left:0;
+
+}
+
+#logo {
+    color: #0086ff;
+    font-size: 32px;
+    letter-spacing: -1px; ;
+    font-family: 'Raleway', sans-serif;
+    margin-right: 48px;
+}
+
+.menu-item {
+    margin: 0;
+    margin-right: 24px;
+    font-family: 'Raleway', sans-serif;
+    font-weight:500;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top:30px;
+    padding-top:30px;
+    top: -8px;
+    position:relative;
+}
+
+article {
+    padding: 18px;
+    margin-bottom: 36px;
+    font-size: 24px;
+    line-height: 1.4;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 10px #aaa;
+}
+
+#heading {
+    font-size: 36px;
+    text-align: center;
+    font-family: 'Raleway', sans-serif;
+}
+/* Descendant Selector */
+/* article p {
+    font-size: 18px;
+    background-color: lightyellow;
+} */
+
+/* child selectors 
+article > p {
+    background-color: lightcoral;
+}*/
+
+/* Ajacent Sibling  selector*/
+
+/* div + p {
+    background-color: lightblue;
+} */
+
+
+/* h3 + p {
+    background-color: lightblue;
+} */
+
+
+/* General Sibling Selector */
+
+div ~ p {
+    background-color: lightblue;
+}

@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+}
+
+header {
+    width: 100%;
+    padding: 32px;
+    box-sizing: border-box;
+    height: 720px;
+    padding-left: 5%;
+    padding-right: 5%;
+   background-image: url(https://img.freepik.com/free-vector/abstract-geometric-wireframe-background_52683-59421.jpg?semt=ais_hybrid&w=740);
+   background-repeat: no-repeat;
+   /* background-size:800px, 800px;
+   background-position: top;
+   */
+   background-size: cover;
+
+}
+
+nav {
+    text-align: center;
+}
+
+nav > span {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+}

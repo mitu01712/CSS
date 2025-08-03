@@ -1,0 +1,20 @@
+div {
+    width: 300px;
+    height: 300px;
+    margin: 100px;
+    background-color: lightblue;
+     /* transform: translateY(-50%); */
+     /* transform: translate(100px, 200px);//(right 100px , buttom 200px)(x axis and y axis) */
+
+     /* transform: translate(-100px, 200px); */
+     /* transform: rotateX(257deg); */
+      /* transform: rotateY(257deg);  */
+
+      /* transform: scaleX(0.5); */
+      /* transform: scaleY(0.5); */
+      /* transform: scale(0.5, 1.5); (x,y)*/
+      /* transform: skewX(13deg);(if i use positive value it work anti clock wish) */
+       transform: skewX(-13deg);
+       /*(if i use nagetive  value it work  clock wish) */
+
+} 

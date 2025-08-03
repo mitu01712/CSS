@@ -1,0 +1,26 @@
+body{
+     margin: 0;
+    background-image: url('https://img.freepik.com/premium-vector/summer-nature-background_43296-40.jpg?ga=GA1.1.715203239.1735910142&semt=ais_hybrid&w=740');
+    background-size: cover;
+   
+}
+
+img{
+    width: 300px;
+    position: absolute;
+    bottom:24px;
+    left:50%;
+    transform: translate(-50%);
+    animation: fly 5s ease-in;
+}
+
+@keyframes fly{
+    0%{
+
+        transform: translate(-50%, 0);
+    }
+
+    100%{
+        transform: translate(-50%, -100vh);
+    }
+}
